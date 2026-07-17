@@ -12,7 +12,7 @@ An end-to-end Machine Learning web application that predicts the resale price of
 ---
 
 ## 🔗 Project Links
-* **Live Web Application:** [https://car-price-prediction-app-00au.onrender.com](https://car-price-prediction-app-00au.onrender.com)
+* **Live Web Application:** https://car-price-predictor-1-r7l4.onrender.com/
 * **GitHub Repository:** https://github.com/Vishwaschouhan/car-price-predictor
 ---
 
